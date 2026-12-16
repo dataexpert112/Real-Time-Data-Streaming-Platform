@@ -1,0 +1,40 @@
+kafka:
+  bootstrap_servers: "kafka:29092"
+  client_bootstrap_servers: "localhost:9092"
+  topics:
+    customer: customer-events
+    product: product-events
+    cart: cart-events
+    order: order-events
+    payment: payment-events
+    inventory: inventory-events
+    shipment: shipment-events
+    processed: processed-events
+    failed: failed-events
+    dead_letter: dead-letter-events
+  partitions: 3
+  replication_factor: 1
+
+streaming:
+  watermark_delay: "10 minutes"
+  window_minutes:
+    sales_1: 1
+    sales_5: 5
+    orders_15: 15
+    customer: 5
+    product: 5
+    payment: 5
+    inventory: 5
+  trigger_seconds: 10
+
+storage:
+  delta_base_path: "/data/delta"
+  parquet_base_path: "/data/parquet"
+  checkpoint_base_path: "/data/checkpoints"
+
+generator:
+  events_per_second: 10
+  duplicate_probability: 0.03
+  invalid_probability: 0.02
+  delayed_probability: 0.05
+

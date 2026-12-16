@@ -1,0 +1,14 @@
+kafka-python==2.0.2
+jsonschema==4.23.0
+PyYAML==6.0.2
+psycopg[binary]==3.2.3
+python-dotenv==1.0.1
+prometheus-client==0.21.0
+streamlit==1.40.2
+pandas==2.2.3
+plotly==5.24.1
+pytest==8.3.4
+pytest-cov==6.0.0
+pyspark==3.5.3
+delta-spark==3.2.1
+

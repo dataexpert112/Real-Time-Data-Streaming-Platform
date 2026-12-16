@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+logs/*.log
+data/*
+checkpoints/*
+!data/.gitkeep
+!checkpoints/.gitkeep
+
